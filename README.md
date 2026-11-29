@@ -1,4 +1,34 @@
-# ilosgames.github.io
-ILOS Games homepage
 
-Contact: realilosgames@gmail.com
+# ILOSGames
+
+Персональный сайт независимого разработчика мобильных игр. Сайт написан на HTML, CSS и JavaScript.
+
+## Локальный запуск
+
+Откройте `index.html` в браузере или запустите Live Server из папки `ilosgames.github.io`. Сборка и установка зависимостей не нужны.
+
+## Содержимое
+
+- `index.html` — главная с избранной игрой и каталогом Bento Grid.
+- `about.html` — страница разработчика.
+- `games/*.html` — отдельные страницы проектов.
+- `js/games-data.js` — данные для карточек и страниц игр.
+- `css/` — цвета, компоненты и адаптивная вёрстка.
+
+## Как добавить реальные материалы
+
+1. Обновите запись об игре в `js/games-data.js`. Для новой игры скопируйте страницу из `games/`, измените в ней `data-game-id`, заголовок и исходный текст. Укажите путь к странице в `pageUrl`.
+2. Положите обложки и скриншоты в `assets/images/games/`. В `cover` и `featuredCover` укажите пути от корня репозитория, например `assets/images/games/my-game.webp`. Добавьте описание изображения в `coverAlt` и, при необходимости, положение кадра в `coverPosition`. Скриншоты задаются массивом объектов с полями `src` и `alt`.
+3. Добавьте действительные ссылки в `platforms` в формате `{ name, url }`. Поле `playUrl` включает кнопку «Играть» у избранной игры. Когда замените концепт реальным проектом, укажите его статус и установите `demo: false`.
+4. Обновите текст на `about.html` и контактный блок `#contacts` на страницах. Временную плашку `studio-art` можно заменить аватаром.
+
+Для GitHub Pages исходной папкой служит корень этого репозитория. Относительные пути поддерживают размещение как в корне домена, так и в подпапке.
+
+## Таблица лидеров
+
+Через Live Server и GitHub Pages таблица читает `Leaderboard.json`. При открытии HTML двойным щелчком используется копия из `js/leaderboard-data.js`. Чтобы обновить эту копию после изменения JSON, выполните в PowerShell из корня репозитория
+
+```powershell
+$rankingJson = Get-Content -Raw -Encoding UTF8 -LiteralPath 'Leaderboard.json'
+[IO.File]::WriteAllText((Join-Path $PWD 'js/leaderboard-data.js'), "const LOCAL_LEADERBOARD = " + $rankingJson.Trim() + ";")
+```

@@ -1,0 +1,81 @@
+@media (min-width: 901px) {
+  .game-grid--bento:not(.is-filtered) {
+    grid-template-columns: minmax(0, 1.52fr) repeat(2, minmax(0, 1fr));
+    grid-template-rows: auto minmax(100px, auto) auto;
+  }
+  .game-grid--bento:not(.is-filtered) .game-card--large,
+  .game-grid--bento:not(.is-filtered) .game-card--tall { grid-row: span 2; }
+  .game-grid--bento:not(.is-filtered) .game-card--large .game-card__media {
+    flex: 1 0 13rem;
+    aspect-ratio: auto;
+  }
+  .game-grid--bento:not(.is-filtered) .game-card--large .game-card__body { flex: 0; }
+  .game-grid--bento:not(.is-filtered) .game-card--large .game-card__title { font-size: 1.75rem; }
+  .game-grid--bento:not(.is-filtered) .game-card--strip { flex-direction: row; }
+  .game-grid--bento:not(.is-filtered) .game-card--strip .game-card__media { flex: 0 0 26%; aspect-ratio: auto; }
+  .game-grid--bento:not(.is-filtered) .game-card--tall .game-card__media { flex: 1 0 9rem; aspect-ratio: auto; }
+  .game-grid--bento:not(.is-filtered) .game-card--tall .game-card__body { flex: 0; }
+}
+
+@media (max-width: 900px) {
+  .hero-layout { grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: .95rem; }
+  .hero-traits { gap: .35rem; }
+  .hero-traits li { min-height: 34px; font-size: .77rem; }
+  .featured-card { border-radius: 28px; }
+  .featured-card__content { padding: clamp(1rem, 3.2vw, 2.1rem); }
+  .game-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .game-grid--bento:not(.is-filtered) .game-card--large { grid-column: 1 / -1; }
+  .game-grid--bento:not(.is-filtered) .game-card--large .game-card__media { aspect-ratio: 3; }
+  .game-grid--bento:not(.is-filtered) .game-card--strip { grid-column: 1 / -1; flex-direction: row; }
+  .game-grid--bento:not(.is-filtered) .game-card--strip .game-card__media { flex: 0 0 29%; aspect-ratio: auto; }
+  .main-nav a { padding-inline: .75rem; }
+  .footer-inner { grid-template-columns: 1fr 1fr; }
+  .footer-nav { grid-column: 1 / -1; grid-row: 2; justify-content: flex-start; }
+}
+
+@media (max-width: 680px) {
+  .container { width: calc(100% - 2rem); }
+  .header-inner { min-height: 72px; flex-wrap: wrap; padding-block: .65rem; }
+  .brand strong { font-size: 1.35rem; }
+  .brand-mark { width: 42px; height: 39px; border-radius: 13px; }
+  .main-nav {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    border-radius: 20px;
+  }
+  .main-nav a { justify-content: center; min-height: 44px; }
+  .main-nav:not([hidden]) { animation: menu-in .2s ease-out; }
+  @keyframes menu-in { from { opacity: 0; transform: translateY(-.3rem); } }
+
+  .hero { padding-block: 1.2rem 3.75rem; }
+  .hero-layout { grid-template-columns: minmax(0, 1fr); gap: 1.3rem; }
+  .hero-intro { padding-inline: .15rem; }
+  .hero-intro h1 { font-size: clamp(2.55rem, 9vw, 3.5rem); }
+  .hero-intro p { margin-block: .75rem .85rem; }
+  .hero-traits { margin-block-end: .85rem; }
+  .featured-card { min-height: 255px; }
+  .featured-card__content { padding: 1.15rem; }
+  .featured-card.has-cover .featured-card__content { max-width: 81%; }
+
+  .catalog-section { padding-block: 2.2rem 2.6rem; }
+  .home-catalog { padding-block-start: .4rem; }
+  .filters { gap: .42rem; }
+  .filter { padding-inline: .62rem; }
+  .game-grid { gap: .8rem; }
+  .about-preview__inner { grid-template-columns: minmax(0, .8fr) minmax(0, 1fr); }
+  .about-page, .game-page { padding-block: 1.3rem 3rem; }
+  .about-page__intro, .game-page__hero, .about-page__notes { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (max-width: 540px) {
+  .game-grid { grid-template-columns: minmax(0, 1fr); }
+  .game-grid--bento:not(.is-filtered) .game-card--large .game-card__media { aspect-ratio: 2.24; }
+  .game-grid--bento:not(.is-filtered) .game-card--strip { flex-direction: column; }
+  .game-grid--bento:not(.is-filtered) .game-card--strip .game-card__media { flex: initial; aspect-ratio: 2.24; }
+  .about-preview__inner { grid-template-columns: minmax(0, 1fr); }
+  .about-preview .studio-art { max-width: 23rem; }
+  .footer-inner { grid-template-columns: minmax(0, 1fr); gap: .6rem; }
+  .footer-nav { grid-column: auto; grid-row: auto; }
+  .footer-nav a { padding-inline: .48rem; }
+}
