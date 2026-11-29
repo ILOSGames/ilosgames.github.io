@@ -3,17 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Готовьте десерты и встречайте гостей в маленьком лесном кафе. Демонстрационный проект ILOSGames.">
+  <meta name="description" content="Slide colorful blocks to matching exits and clear the board. Every move counts!">
   <meta name="theme-color" content="#f7f1ff">
-  <title>Кафе «Земляничка» — ILOSGames</title>
+  <title>Simple Block Jam — ILOSGames</title>
   <link rel="stylesheet" href="../css/style.css">
   <link rel="stylesheet" href="../css/components.css">
   <link rel="stylesheet" href="../css/responsive.css">
   <script src="../js/main.js" defer></script>
-  <script src="../js/games-data.js" defer></script>
-  <script src="../js/game-page.js" defer></script>
 </head>
-<body data-game-id="berry-cafe" data-root="../">
+<body data-root="../">
   <a class="skip-link" href="#main">К содержанию</a>
   <header class="site-header">
     <div class="container header-inner">
@@ -32,30 +30,31 @@
   <main id="main" tabindex="-1">
     <article class="container game-page" aria-labelledby="game-title">
       <a class="back-link" href="../index.html#games">Все игры</a>
-      <div class="game-page__hero" data-theme="peach">
-        <div class="game-page__cover" data-game-cover></div>
+      <div class="game-page__hero" data-theme="blue">
+        <div class="game-page__cover"><img src="../assets/images/games/simple-block-jam-banner.png" alt="Simple Block Jam"></div>
         <div class="game-page__intro">
-          <div class="tag-list" data-game-tags><span class="tag tag--genre">Симулятор</span><span class="tag">Концепт</span><span class="tag tag--demo">Демо</span></div>
-          <h1 id="game-title" data-game-title>Кафе «Земляничка»</h1>
-          <p class="lead" data-game-summary>Готовьте десерты и встречайте гостей в маленьком лесном кафе.</p>
-          <div class="platforms" data-game-platforms hidden></div>
+          <h1 id="game-title">Simple Block Jam</h1>
+          <p class="lead" lang="en">Slide colorful blocks to matching exits and clear the board. Every move counts!</p>
+          <div class="platforms"><a class="button button--green" href="https://play.google.com/store/apps/details?id=com.ILOSGames.SimpleBlockJam">Google Play</a></div>
         </div>
       </div>
       <section class="surface game-page__description" aria-labelledby="description-title">
         <h2 id="description-title">Об игре</h2>
-        <p data-game-description>Выдра открывает лесное кафе. Запоминайте заказы, готовьте ягодные десерты и подавайте их гостям, пока на кухне пахнет свежей выпечкой.</p>
-        <h3>Игровые возможности</h3>
-        <ul class="game-features" data-game-features>
-          <li>Приготовление десертов</li>
-          <li>Обслуживание лесных гостей</li>
-          <li>Развитие меню кафе</li>
-        </ul>
+        <div class="game-description-copy" lang="en">
+        <p>Every block has a way out. Can you find it?</p>
+        <p>Slide colorful shapes across the board and guide them through exits of the same color. Clear every block to solve the puzzle!</p>
+        <p>The rules are simple, but the path isn't always clear. Blocks get in each other's way, and every shape needs enough room to pass. Open up routes, plan the order of your moves, and work your way toward a clear board.</p>
+        <h3>MAKE EVERY MOVE COUNT</h3>
+        <p>Campaign puzzles have a limited number of moves. Think ahead and guide every block out before you run out. After each victory, compare your move count with the puzzle's minimum.</p>
+        <h3>BUILD YOUR SKILLS</h3>
+        <p>Start with small boards and simple shapes. As you progress, discover new shapes, more colors, and larger boards that put your planning skills to the test.</p>
+        <h3>CREATE YOUR OWN CHALLENGE</h3>
+        <p>Customize puzzle settings and generate new boards in Custom mode. With no move limit, you can experiment freely and solve puzzles at your own pace.</p>
+        <h3>FEATURES</h3>
+        <ul><li>Simple drag controls.</li><li>Colorful blocks in a variety of shapes.</li><li>A campaign with progressively more complex puzzles.</li><li>Generated puzzles for fresh challenges.</li><li>Custom mode with adjustable settings and no move limit.</li><li>Undo moves or restart a puzzle to try a new approach.</li><li>Saved progress so you can pick up where you left off.</li></ul>
+        <p>Make room, find the right order, and guide every block home!</p>
+        </div>
       </section>
-      <section class="surface game-page__gallery" aria-labelledby="gallery-title" data-gallery hidden>
-        <h2 id="gallery-title">Скриншоты</h2>
-        <div class="gallery" data-gallery-list></div>
-      </section>
-      <a class="button button--primary" href="../index.html#games">Вернуться в каталог</a>
     </article>
   </main>
   <footer class="site-footer">

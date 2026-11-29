@@ -3,19 +3,17 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Выращивайте ягоды, обустраивайте ферму и проводите время с лисёнком-садоводом. Демонстрационный проект ILOSGames.">
+  <meta name="description" content="Climb an enchanted library, cast spells, and beat your height record.">
   <meta name="theme-color" content="#f7f1ff">
-  <title>Ягодная ферма — ILOSGames</title>
+  <title>Spell Jumper — ILOSGames</title>
   <link rel="stylesheet" href="../css/style.css">
   <link rel="stylesheet" href="../css/components.css">
   <link rel="stylesheet" href="../css/responsive.css">
   <script src="../js/main.js" defer></script>
-  <script src="../js/games-data.js" defer></script>
-  <script src="../js/game-page.js" defer></script>
   <script src="../js/leaderboard-data.js" defer></script>
   <script src="../js/leaderboard.js" defer></script>
 </head>
-<body data-game-id="berry-farm" data-root="../">
+<body data-root="../">
   <a class="skip-link" href="#main">К содержанию</a>
   <header class="site-header">
     <div class="container header-inner">
@@ -34,30 +32,24 @@
   <main id="main" tabindex="-1">
     <article class="container game-page" aria-labelledby="game-title">
       <a class="back-link" href="../index.html#games">Все игры</a>
-      <div class="game-page__hero" data-theme="green">
-        <div class="game-page__cover" data-game-cover></div>
+      <div class="game-page__hero" data-theme="purple">
+        <div class="game-page__cover"><img src="../assets/images/games/spell-jumper-banner.png" alt="Spell Jumper"></div>
         <div class="game-page__intro">
-          <div class="tag-list" data-game-tags><span class="tag tag--genre">Симулятор</span><span class="tag">Концепт</span><button class="demo-label leaderboard-trigger" type="button" aria-haspopup="dialog" aria-controls="leaderboard" data-leaderboard-open>Leaderboard</button></div>
-          <h1 id="game-title" data-game-title>Ягодная ферма</h1>
-          <p class="lead" data-game-summary>Выращивайте ягоды, обустраивайте ферму и проводите время с лисёнком-садоводом.</p>
-          <div class="platforms" data-game-platforms hidden></div>
+          <h1 id="game-title">Spell Jumper</h1>
+          <p class="lead" lang="en">Climb an enchanted library, cast spells, and beat your height record.</p>
+          <div class="platforms"><button class="button button--cream" type="button" disabled>Soon</button> <button class="demo-label leaderboard-trigger" type="button" aria-haspopup="dialog" aria-controls="leaderboard" data-leaderboard-open>Leaderboard</button></div>
         </div>
       </div>
       <section class="surface game-page__description" aria-labelledby="description-title">
         <h2 id="description-title">Об игре</h2>
-        <p data-game-description>Лисёнок обустраивает ферму на солнечном холме. Посадите первые ягоды, соберите урожай и превратите маленькую грядку в живописный сад.</p>
-        <h3>Игровые возможности</h3>
-        <ul class="game-features" data-game-features>
-          <li>Посадка и сбор ягод</li>
-          <li>Украшение фермы</li>
-          <li>Уход за садом в своём темпе</li>
-        </ul>
+        <div class="game-description-copy" lang="en">
+        <p>How high can you climb before the library fights back?</p>
+        <p>In Spell Jumper, you play a young wizard climbing an enchanted library one jump at a time. Land on moving and crumbling platforms, blast haunted books with your wand, and watch out for ledges that vanish as you approach.</p>
+        <p>Collect mana to conjure a platform when the next landing is just out of reach. Unlock Spectral Dash to surge upward, or grab Winged Boots, a magic shield, or a coin magnet to make the most of your run.</p>
+        <ul><li>Chase your height record. See how many meters you can climb in an endless ascent with a changing route.</li><li>Take on surprise challenges. Climb through stretches of moving platforms, dodge a rush of hazards, or scoop up extra coins during Gold Rain.</li><li>Make the wizard your own. Spend the coins you earn on ability upgrades, wizard outfits, and new backgrounds.</li><li>Choose how you play. Tilt your device to steer, or switch to touch controls and drag on the lower half of the screen to move. Tap the upper half to fire in touch mode.</li></ul>
+        <p>One more jump could be all it takes to set a new record.</p>
+        </div>
       </section>
-      <section class="surface game-page__gallery" aria-labelledby="gallery-title" data-gallery hidden>
-        <h2 id="gallery-title">Скриншоты</h2>
-        <div class="gallery" data-gallery-list></div>
-      </section>
-      <a class="button button--primary" href="../index.html#games">Вернуться в каталог</a>
     </article>
   </main>
   <dialog class="leaderboard" id="leaderboard" aria-labelledby="leaderboard-title">

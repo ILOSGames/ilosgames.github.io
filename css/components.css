@@ -212,6 +212,11 @@
 }
 .featured-card__content { padding: clamp(1.15rem, 4vw, 3.15rem); }
 .featured-card.has-cover .featured-card__content { max-width: 65%; }
+.featured-card.has-cover { display: block; min-height: 0; }
+.featured-card.has-cover .featured-card__media { position: static; }
+.featured-card.has-cover .featured-card__media img { height: auto; aspect-ratio: 1024 / 500; object-fit: contain; }
+.featured-card.has-cover::after { content: none; }
+.featured-card.has-cover .featured-card__content { max-width: none; padding: clamp(1rem, 2.5vw, 2rem); }
 .featured-card__labels, .featured-card__actions {
   display: flex;
   flex-wrap: wrap;
@@ -384,6 +389,7 @@
   background: linear-gradient(132deg, var(--cover-start, var(--lavender)), var(--cover-end, var(--canvas)));
 }
 .game-card__media { aspect-ratio: 2.24; }
+.game-grid--bento .game-card__media { aspect-ratio: 1; }
 .game-card__media img, .game-page__cover img {
   position: absolute;
   inset: 0;
@@ -392,6 +398,11 @@
   object-fit: cover;
 }
 .game-card__media img { transition: transform .25s; }
+.game-grid--bento .game-card__media img { object-fit: contain; }
+.game-grid--bento { grid-template-rows: none; }
+.button:disabled { background: var(--lavender); color: var(--muted); cursor: default; opacity: .8; }
+.game-description-copy { max-width: 75ch; }
+.game-description-copy > * + * { margin-block-start: .85rem; }
 @media (hover: hover) {
   .game-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-lift); }
   .game-card:hover img { transform: scale(1.035); }
@@ -526,7 +537,8 @@
 .surface h3 { margin-block: .85rem .45rem; }
 .back-link { display: inline-flex; align-items: center; min-height: 44px; font-weight: 750; }
 .game-page__hero { background: linear-gradient(121deg, var(--cover-end), var(--cream)); }
-.game-page__cover { align-self: stretch; min-height: clamp(12rem, 24vw, 22rem); border-radius: 19px; }
+.game-page__cover { align-self: center; aspect-ratio: 1024 / 500; min-height: 0; border-radius: 19px; }
+.game-page__cover img { object-fit: contain; }
 .game-page__intro .tag-list { margin-block-end: .65rem; }
 .game-features { padding-inline-start: 1.25rem; }
 .platforms { display: flex; flex-wrap: wrap; gap: .5rem; }

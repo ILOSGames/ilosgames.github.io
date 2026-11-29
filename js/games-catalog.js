@@ -7,28 +7,37 @@
       <div class="game-card__media"></div>
       <div class="game-card__body">
         <h3 class="game-card__title"></h3>
-        <p></p>
+        <p lang="en"></p>
         <div class="game-card__actions">
-          <div class="tag-list">
-            <span class="tag tag--status"></span>
-            <span class="tag tag--demo">Демо</span>
-          </div>
-          <a class="button button--green card-link">Подробнее</a>
+          <a class="button button--cream card-link">Подробнее</a>
         </div>
       </div>
     </article>`;
+
+  function createPlayButton(game) {
+    const button = document.createElement(game.playUrl ? "a" : "button");
+    if (game.playUrl) {
+      button.className = "button button--green";
+      button.href = game.playUrl;
+      button.textContent = "Google Play";
+    } else {
+      button.className = "button button--cream";
+      button.type = "button";
+      button.disabled = true;
+      button.textContent = "Soon";
+    }
+    return button;
+  }
 
   function createCard(game) {
     const card = cardTemplate.content.firstElementChild.cloneNode(true);
     const link = card.querySelector(".card-link");
 
     card.dataset.theme = game.theme;
-    if (game.layout) card.classList.add(`game-card--${game.layout}`);
     addGameCover(card.querySelector(".game-card__media"), game, game.cover);
     card.querySelector(".game-card__title").textContent = game.title;
     card.querySelector("p").textContent = game.shortDescription;
-    card.querySelector(".tag--status").textContent = game.status;
-    card.querySelector(".tag--demo").hidden = !game.demo;
+    link.before(createPlayButton(game));
     link.href = root + game.pageUrl;
     link.setAttribute("aria-label", `Подробнее об игре «${game.title}»`);
     return card;
@@ -49,10 +58,7 @@
     featured.querySelector("h2").textContent = game.title;
     featured.querySelector("[data-feature-description]").textContent = game.shortDescription;
     featured.querySelector("[data-feature-details]").href = root + game.pageUrl;
-    if (game.playUrl) {
-      play.href = game.playUrl;
-      play.hidden = false;
-    }
+    play.replaceWith(createPlayButton(game));
     featured.hidden = false;
   }
 })();
