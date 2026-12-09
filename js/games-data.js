@@ -15,6 +15,7 @@ const GAMES = [
     "title": "Toy Car Sort",
     "shortDescription": "Sort colorful toy cars, merge matching rides, and solve parking puzzles!",
     "playUrl": "https://play.google.com/store/apps/details?id=com.ILOSGames.ToyCarsSort",
+    "crazyGamesUrl": "https://www.crazygames.com/preview/517a1fea-3fe1-47b5-8994-ca3688330f42",
     "cover": "assets/images/games/toy-car-sort.png",
     "featuredCover": "assets/images/games/toy-car-sort-banner.png",
     "theme": "peach",
@@ -30,6 +31,18 @@ const GAMES = [
     "featuredCover": "assets/images/games/simple-block-jam-banner.png",
     "theme": "blue",
     "pageUrl": "games/simple-block-jam.html",
+    "featured": false
+  },
+  {
+    "id": "lumberborn",
+    "title": "Lumberborn",
+    "shortDescription": "Chop trees, earn coins, and upgrade your axe in a stylized low-poly forest.",
+    "playUrl": "https://www.crazygames.com/preview/08cce07b-a804-4004-b6b9-bd4f7e193c4b",
+    "playLabel": "CrazyGames",
+    "cover": "assets/images/games/lumberborn.png",
+    "coverAlt": "Lumberborn",
+    "theme": "peach",
+    "pageUrl": "games/lumberborn.html",
     "featured": false
   }
 ];

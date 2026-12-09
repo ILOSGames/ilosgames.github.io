@@ -115,6 +115,8 @@
 .button--cream:hover { background: var(--lavender); }
 .button--green { background: var(--green); color: var(--white); }
 .button--green:hover { background: var(--green-hover); }
+.button--lavender { background: var(--lavender); color: var(--purple-deep); }
+.button--lavender:hover { background: var(--footer); }
 
 .hero {
   position: relative;
@@ -538,6 +540,7 @@
 .back-link { display: inline-flex; align-items: center; min-height: 44px; font-weight: 750; }
 .game-page__hero { background: linear-gradient(121deg, var(--cover-end), var(--cream)); }
 .game-page__cover { align-self: center; aspect-ratio: 1024 / 500; min-height: 0; border-radius: 19px; }
+.game-page__cover--wide { aspect-ratio: 16 / 9; }
 .game-page__cover img { object-fit: contain; }
 .game-page__intro .tag-list { margin-block-end: .65rem; }
 .game-features { padding-inline-start: 1.25rem; }

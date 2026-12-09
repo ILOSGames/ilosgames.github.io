@@ -19,7 +19,7 @@
     if (game.playUrl) {
       button.className = "button button--green";
       button.href = game.playUrl;
-      button.textContent = "Google Play";
+      button.textContent = game.playLabel || "Google Play";
     } else {
       button.className = "button button--cream";
       button.type = "button";
@@ -38,6 +38,13 @@
     card.querySelector(".game-card__title").textContent = game.title;
     card.querySelector("p").textContent = game.shortDescription;
     link.before(createPlayButton(game));
+    if (game.crazyGamesUrl) {
+      const crazyGamesLink = document.createElement("a");
+      crazyGamesLink.className = "button button--lavender";
+      crazyGamesLink.href = game.crazyGamesUrl;
+      crazyGamesLink.textContent = "CrazyGames";
+      link.before(crazyGamesLink);
+    }
     link.href = root + game.pageUrl;
     link.setAttribute("aria-label", `Подробнее об игре «${game.title}»`);
     return card;
