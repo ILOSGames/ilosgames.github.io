@@ -18,12 +18,12 @@
     const sorted = [...entries].sort((a, b) => b.height - a.height);
     sorted.forEach(({ name, height }, index) => {
       const row = body.insertRow();
-      for (const value of [index + 1, name, `${height} м`]) {
+      for (const value of [index + 1, name, `${height} m`]) {
         row.insertCell().textContent = value;
       }
     });
     results.hidden = search.hidden = sorted.length === 0;
-    status.textContent = sorted.length ? "" : "Рекордов пока нет.";
+    status.textContent = sorted.length ? "" : "No scores yet.";
   }
 
   trigger.addEventListener("click", async () => {
@@ -35,7 +35,7 @@
       try {
         renderEntries(LOCAL_LEADERBOARD);
       } catch {
-        status.textContent = "Не удалось загрузить локальную таблицу лидеров.";
+        status.textContent = "Could not load the local leaderboard.";
       }
       return;
     }
@@ -43,21 +43,21 @@
     request?.abort();
     const controller = new AbortController();
     request = controller;
-    status.textContent = "Загрузка результатов…";
+    status.textContent = "Loading scores…";
     try {
       const response = await fetch(document.body.dataset.root + "Leaderboard.json", {
         cache: "no-cache",
         signal: controller.signal
       });
       if (response.status === 404) {
-        if (!controller.signal.aborted) status.textContent = "Сервер не нашёл Leaderboard.json.";
+        if (!controller.signal.aborted) status.textContent = "Leaderboard.json was not found on the server.";
         return;
       }
       if (!response.ok) throw new Error("Leaderboard request failed");
       const data = await response.json();
       if (!controller.signal.aborted) renderEntries(data);
     } catch {
-      if (!controller.signal.aborted) status.textContent = "Не удалось загрузить таблицу лидеров.";
+      if (!controller.signal.aborted) status.textContent = "Could not load the leaderboard.";
     }
   });
 
@@ -73,10 +73,10 @@
     status.textContent = "";
     if (!nickname) return;
     if (!matches.length) {
-      status.textContent = "Игрок с таким никнеймом не найден.";
+      status.textContent = "No player found with that nickname.";
       return;
     }
-    status.textContent = `Совпадений: ${matches.length}. Первое место среди совпадений: ${matches[0].cells[0].textContent}.`;
+    status.textContent = `Matches found: ${matches.length}. Best rank: ${matches[0].cells[0].textContent}.`;
     matches[0].scrollIntoView({ block: "center", inline: "nearest" });
   });
 

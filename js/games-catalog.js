@@ -9,7 +9,7 @@
         <h3 class="game-card__title"></h3>
         <p lang="en"></p>
         <div class="game-card__actions">
-          <a class="button button--cream card-link">Подробнее</a>
+          <a class="button button--cream card-link">Learn more</a>
         </div>
       </div>
     </article>`;
@@ -46,7 +46,7 @@
       link.before(crazyGamesLink);
     }
     link.href = root + game.pageUrl;
-    link.setAttribute("aria-label", `Подробнее об игре «${game.title}»`);
+    link.setAttribute("aria-label", `Learn more about ${game.title}`);
     return card;
   }
 

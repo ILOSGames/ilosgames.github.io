@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ru">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -14,24 +14,24 @@
   <script src="../js/leaderboard.js" defer></script>
 </head>
 <body data-root="../">
-  <a class="skip-link" href="#main">К содержанию</a>
+  <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="../index.html" aria-label="ILOSGames — главная">
+      <a class="brand" href="../index.html" aria-label="ILOSGames home">
         <img class="brand-mark" src="../assets/images/ilosgames-icon.png" alt="" width="47" height="43">
-        <span><strong>ILOSGames <span class="brand-heart" aria-hidden="true">♡</span></strong><small>Игры для всех</small></span>
+        <span><strong>ILOSGames <span class="brand-heart" aria-hidden="true">♡</span></strong><small>Games for everyone</small></span>
       </a>
-      <button class="menu-toggle" type="button" aria-controls="main-nav" aria-expanded="false" hidden><span>Меню</span></button>
-      <nav class="main-nav" id="main-nav" aria-label="Основная навигация">
-        <a href="../index.html">Главная</a>
-        <a href="../index.html#games" class="is-section-active">Игры</a>
-        <a href="../index.html#contacts">Контакты</a>
+      <button class="menu-toggle" type="button" aria-controls="main-nav" aria-expanded="false" hidden><span>Menu</span></button>
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+        <a href="../index.html">Home</a>
+        <a href="../index.html#games" class="is-section-active">Games</a>
+        <a href="../index.html#contacts">Contact</a>
       </nav>
     </div>
   </header>
   <main id="main" tabindex="-1">
     <article class="container game-page" aria-labelledby="game-title">
-      <a class="back-link" href="../index.html#games">Все игры</a>
+      <a class="back-link" href="../index.html#games">All games</a>
       <div class="game-page__hero" data-theme="purple">
         <div class="game-page__cover"><img src="../assets/images/games/spell-jumper-banner.png" alt="Spell Jumper"></div>
         <div class="game-page__intro">
@@ -41,7 +41,7 @@
         </div>
       </div>
       <section class="surface game-page__description" aria-labelledby="description-title">
-        <h2 id="description-title">Об игре</h2>
+        <h2 id="description-title">About the game</h2>
         <div class="game-description-copy" lang="en">
         <p>How high can you climb before the library fights back?</p>
         <p>In Spell Jumper, you play a young wizard climbing an enchanted library one jump at a time. Land on moving and crumbling platforms, blast haunted books with your wand, and watch out for ledges that vanish as you approach.</p>
@@ -54,17 +54,17 @@
   </main>
   <dialog class="leaderboard" id="leaderboard" aria-labelledby="leaderboard-title">
     <div class="leaderboard__header">
-      <h2 id="leaderboard-title">Таблица лидеров</h2>
-      <form method="dialog"><button class="button leaderboard__close" autofocus>Закрыть</button></form>
+      <h2 id="leaderboard-title">Leaderboard</h2>
+      <form method="dialog"><button class="button leaderboard__close" autofocus>Close</button></form>
     </div>
-    <form class="leaderboard__search" role="search" aria-label="Поиск игрока" data-leaderboard-search hidden>
-      <input type="search" name="nickname" aria-label="Никнейм" placeholder="Никнейм">
-      <button class="button leaderboard__close" type="submit">Искать</button>
+    <form class="leaderboard__search" role="search" aria-label="Find a player" data-leaderboard-search hidden>
+      <input type="search" name="nickname" aria-label="Nickname" placeholder="Nickname">
+      <button class="button leaderboard__close" type="submit">Search</button>
     </form>
     <p role="status" data-leaderboard-status></p>
     <div class="leaderboard__results" data-leaderboard-results hidden>
       <table>
-        <thead><tr><th scope="col">Место</th><th scope="col">Игрок</th><th scope="col">Высота</th></tr></thead>
+        <thead><tr><th scope="col">Rank</th><th scope="col">Player</th><th scope="col">Height</th></tr></thead>
         <tbody></tbody>
       </table>
     </div>
@@ -72,17 +72,17 @@
   <footer class="site-footer">
     <div class="footer-wave" aria-hidden="true"></div>
     <div class="container footer-inner">
-      <a class="brand" href="../index.html" aria-label="ILOSGames — главная">
+      <a class="brand" href="../index.html" aria-label="ILOSGames home">
         <img class="brand-mark" src="../assets/images/ilosgames-icon.png" alt="" width="47" height="43">
-        <span><strong>ILOSGames <span class="brand-heart" aria-hidden="true">♡</span></strong><small>Игры для всех</small></span>
+        <span><strong>ILOSGames <span class="brand-heart" aria-hidden="true">♡</span></strong><small>Games for everyone</small></span>
       </a>
-      <nav class="footer-nav" aria-label="Навигация в подвале">
-        <a href="../index.html">Главная</a>
-        <a href="../index.html#games">Игры</a>
-        <a href="../index.html#contacts">Контакты</a>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="../index.html">Home</a>
+        <a href="../index.html#games">Games</a>
+        <a href="../index.html#contacts">Contact</a>
       </nav>
       <section class="footer-contact" id="contacts" aria-labelledby="contacts-title">
-        <h2 id="contacts-title">Контакты</h2>
+        <h2 id="contacts-title">Contact</h2>
         <p><a href="mailto:realilosgames@gmail.com">realilosgames@gmail.com</a></p>
       </section>
       <p class="copyright">© <span data-year>2026</span> ILOSGames</p>
