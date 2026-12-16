@@ -548,3 +548,45 @@
 .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); gap: 1rem; }
 .gallery a { display: block; border-radius: 15px; }
 .gallery img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: inherit; }
+
+.game-gallery {
+  position: relative;
+  align-self: center;
+  width: 100%;
+  min-width: 0;
+}
+.game-gallery__controls {
+  position: absolute;
+  z-index: 1;
+  inset-inline: 0;
+  inset-block-end: 0;
+  display: flex;
+  justify-content: center;
+  pointer-events: none;
+}
+.game-gallery__controls button {
+  display: grid;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  place-items: center;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  cursor: pointer;
+  pointer-events: auto;
+}
+.game-gallery__controls button:focus-visible { outline-offset: -3px; }
+.game-gallery__controls button::before {
+  width: 10px;
+  height: 10px;
+  border: 1px solid var(--white);
+  border-radius: 50%;
+  background: var(--lavender);
+  box-shadow: 0 1px 4px #28163899;
+  content: "";
+}
+.game-gallery__controls button:hover::before,
+.game-gallery__controls button[aria-pressed="true"]::before {
+  background: var(--purple);
+}

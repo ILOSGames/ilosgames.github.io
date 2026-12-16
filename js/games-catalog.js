@@ -34,7 +34,9 @@
     const link = card.querySelector(".card-link");
 
     card.dataset.theme = game.theme;
-    addGameCover(card.querySelector(".game-card__media"), game, game.cover);
+    const media = card.querySelector(".game-card__media");
+    addGameCover(media, game, game.cover);
+    addGameGallery(media, game);
     card.querySelector(".game-card__title").textContent = game.title;
     card.querySelector("p").textContent = game.shortDescription;
     link.before(createPlayButton(game));
@@ -47,6 +49,11 @@
     }
     link.href = root + game.pageUrl;
     link.setAttribute("aria-label", `Learn more about ${game.title}`);
+    card.addEventListener("click", (event) => {
+      if (event.defaultPrevented || event.target.closest("a, button")) return;
+
+      location.assign(link.href);
+    });
     return card;
   }
 
@@ -59,8 +66,10 @@
   const game = GAMES.find((entry) => entry.featured);
   if (featured && game) {
     const play = featured.querySelector("[data-feature-play]");
-    if (addGameCover(featured.querySelector(".featured-card__media"), game, game.featuredCover || game.cover, true)) {
+    const media = featured.querySelector(".featured-card__media");
+    if (addGameCover(media, game, game.featuredCover || game.cover, true)) {
       featured.classList.add("has-cover");
+      addGameGallery(media, game);
     }
     featured.querySelector("h2").textContent = game.title;
     featured.querySelector("[data-feature-description]").textContent = game.shortDescription;
