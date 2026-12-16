@@ -35,3 +35,7 @@ $rankingJson = Get-Content -Raw -Encoding UTF8 -LiteralPath 'Leaderboard.json'
 ## GitHub Pages
 
 Корень Git-репозитория и корень сайта находятся в папке `ilosgames.github.io`. Внутренние пути относительные и подходят для размещения в корне домена или в подпапке. Конфигурация GitHub Pages находится в `_config.yml`.
+
+В настройках репозитория GitHub откройте **Settings → Pages** и для публикации из ветки выберите **Deploy from a branch → main → /(root)**. После отправки коммитов и завершения публикации сайт доступен по адресу [ilosgames.github.io](https://ilosgames.github.io/).
+
+Откройте [Leaderboard.json](https://ilosgames.github.io/Leaderboard.json) и проверьте кнопку Leaderboard на главной и на странице Spell Jumper. Обе страницы читают один JSON из корня опубликованного сайта. Относительные пути в HTML и JavaScript разрешаются относительно адреса сайта.

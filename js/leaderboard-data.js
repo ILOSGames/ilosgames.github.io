@@ -97,7 +97,7 @@ const LOCAL_LEADERBOARD = {
             "height": 971
         },
         {
-            "name": "VioletSprite",
+            "name": "ILOSGames",
             "height": 1017
         },
         {
